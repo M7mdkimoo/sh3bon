@@ -69,7 +69,7 @@ const specialties = [
     description: 'توليفة اسبرسو خفيفة وناعمة، حموضة خفيفة وحلاوة طبيعية، مثالية للبدء في يومك بكل نشاط ولطف.',
     weight: 'عبوة 250 جرام',
     price: 190,
-    image: 'https://images.unsplash.com/photo-151097252790b-af4f42df8e40?q=80&w=600&auto=format&fit=crop'
+    image: '/images/espresso_bag.png'
   },
   {
     id: 'espresso-medium',
@@ -77,7 +77,7 @@ const specialties = [
     description: 'توازن مثالي بين القوام الثقيل والنعومة، نكهة كلاسيكية غنية بوش رائع لمحبي الطعم المتزن.',
     weight: 'عبوة 250 جرام',
     price: 225,
-    image: 'https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=600&auto=format&fit=crop'
+    image: '/images/espresso_bag.png'
   },
   {
     id: 'espresso-large',
@@ -85,7 +85,7 @@ const specialties = [
     description: 'اسبرسو قوي ذو قوام ممتلئ ونكهة غنية بالشوكولاتة الداكنة، لجرعة تركيز مضاعفة وممتازة.',
     weight: 'عبوة 250 جرام',
     price: 275,
-    image: 'https://images.unsplash.com/photo-1541173109020-9c5d8a48e169?q=80&w=600&auto=format&fit=crop'
+    image: '/images/espresso_bag.png'
   },
   {
     id: 'espresso-strong',
@@ -93,7 +93,7 @@ const specialties = [
     description: 'الأقوى في عائلة الإسبرسو. طعم جبار وقوام فائق الكثافة لعشاق المزاج العالي والطاقة القصوى.',
     weight: 'عبوة 250 جرام',
     price: 375,
-    image: 'https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?q=80&w=600&auto=format&fit=crop'
+    image: '/images/espresso_bag.png'
   },
   {
     id: 'green-slimming',
@@ -101,7 +101,7 @@ const specialties = [
     description: 'حبات بن خضراء طازجة غير محمصة ومطحونة بعناية، غنية بمضادات الأكسدة وحمض الكلوروجينيك لدعم التخسيس والصحة العامة.',
     weight: 'عبوة 250 جرام',
     price: 240,
-    image: 'https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=600&auto=format&fit=crop'
+    image: '/images/green_coffee_bag.png'
   },
   {
     id: 'arabic-coffee',
@@ -109,7 +109,7 @@ const specialties = [
     description: 'خلطة قهوة عربية أصيلة مع الهيل والزعفران على الأصول، تأخذك في رحلة إلى كرم الضيافة والذوق الرفيع.',
     weight: 'عبوة 250 جرام',
     price: 330,
-    image: 'https://images.unsplash.com/photo-1552346986-1a74a1b0b3b1?q=80&w=600&auto=format&fit=crop'
+    image: '/images/arabic_coffee_bag.png'
   }
 ];
 
@@ -235,11 +235,11 @@ const CoffeeMenu: React.FC = () => {
                 className={`luxury-card rounded-3xl overflow-hidden flex flex-col transition-all duration-1000 ${onScreen ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-20'}`}
                 style={{ transitionDelay: `${idx * 150}ms` }}
               >
-                <div className="h-64 relative overflow-hidden bg-black/40">
+                <div className="h-80 relative overflow-hidden bg-black/40 p-4 flex items-center justify-center">
                   <img
                     src={item.image}
                     alt={item.name}
-                    className="w-full h-full object-cover transition-all duration-700 hover:scale-105"
+                    className="w-full h-full object-contain transition-all duration-700 hover:scale-105"
                   />
                   <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#0a0a0a] to-transparent"></div>
                 </div>
