@@ -241,6 +241,16 @@ const CoffeeMenu: React.FC = () => {
                     alt={item.name}
                     className="w-full h-full object-contain transition-all duration-700 hover:scale-105"
                   />
+                  <div className="absolute inset-0 flex items-center justify-center pointer-events-none pb-8">
+                    <img
+                      src="/images/logo-golden-3d.png"
+                      alt="Logo"
+                      className="w-20 h-20 object-contain"
+                      style={{
+                        filter: 'invert(58%) sepia(85%) saturate(368%) hue-rotate(355deg) brightness(88%) contrast(91%) drop-shadow(0 4px 6px rgba(0,0,0,0.9))',
+                      }}
+                    />
+                  </div>
                   <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#0a0a0a] to-transparent"></div>
                 </div>
 
